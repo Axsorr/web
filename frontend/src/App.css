@@ -1,0 +1,9 @@
+.terminal-container {
+  background-color: #1a1a2e;
+  color: #00ff41;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
